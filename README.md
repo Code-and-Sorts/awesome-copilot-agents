@@ -221,6 +221,7 @@ This section highlights useful MCP servers you can add to your Copilot setup to 
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Break down complex problems into structured steps.
 - [GitHub](https://github.com/github/github-mcp-server) - Allow your agent access to repository and workflow management.
 - [Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time) - Enables agents to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Official MIT MCP server (keyless docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards.
 
 ### Development MCPs
 
