@@ -206,6 +206,7 @@ Agent Skills are portable, [open standard](https://agentskills.io/home), version
 - [Playwright CLI](https://github.com/microsoft/playwright-cli/blob/main/skills/playwright-cli/SKILL.md) - Automate browser interactions, test web pages and work with Playwright tests.
 - [Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) - Create distinctive, production-grade frontend interfaces with high design quality.
 - [Webapp Testing](https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md) - Toolkit for interacting with and testing local web applications using Playwright.
+- [Three.js Visual QA](https://github.com/mintdotgg/mint-threejs-qa/blob/main/skills/threejs-visual-qa/SKILL.md) - Multi-angle Playwright visual inspection skill and harness for verifying Three.js / WebGL scenes.
 
 ## MCPs
 
@@ -226,6 +227,7 @@ This section highlights useful MCP servers you can add to your Copilot setup to 
 
 - [Playwright](https://github.com/microsoft/playwright-mcp) - Playwright MCP to automate browser interactions, test web pages and work with Playwright tests.
 - [Context7](https://github.com/upstash/context7) - Inject version-specific code documentation in your agent session to provide the correct API docs for code generation.
+- [Mint Modeler](https://mcp.mint.gg/docs) - Hosted Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`, OAuth 2.1) for generating, searching, and editing 3D GLB assets and browsing 8,500+ free CC0 3D models.
 
 ### Cloud MCPs
 
