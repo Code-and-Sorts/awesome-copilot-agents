@@ -26,6 +26,8 @@
 
 ## Contents
 
+- [money-qr-svg-mcp](https://github.com/mheci/money-qr-svg-mcp) - Zero-dependency MCP server & Cloudflare Worker for QR code, barcode, badge, and OG social card SVG generation.
+
 - [Why Copilot Agents](#why-copilot-agents)
 - [Instructions](#instructions)
   - [Boilerplates & Templates](#boilerplates--templates)
