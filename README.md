@@ -226,6 +226,7 @@ This section highlights useful MCP servers you can add to your Copilot setup to 
 
 - [Playwright](https://github.com/microsoft/playwright-mcp) - Playwright MCP to automate browser interactions, test web pages and work with Playwright tests.
 - [Context7](https://github.com/upstash/context7) - Inject version-specific code documentation in your agent session to provide the correct API docs for code generation.
+- [money-qr-svg-mcp](https://github.com/mheci/money-qr-svg-mcp) - Zero-dependency MCP server and Cloudflare Worker for QR code, barcode, badge, and OG social card SVG generation.
 
 ### Cloud MCPs
 
