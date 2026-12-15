@@ -181,7 +181,7 @@ The built-in available custom agents are:
 
 ## Agent Skills
 
-Agent Skills are portable, [open standard](https://agentskills.io/home), version-controlled folders of instructions, scripts, and resources that agents can discover and load on demand to do tasks more accurately and efficiently. They let agents gain domain expertise, new capabilities, and repeatable workflowsâ€”while making those same skills reusable across different compatible agent products and teams.
+Agent Skills are portable, [open standard](https://agentskills.io/home), version-controlled folders of instructions, scripts, and resources that agents can discover and load on demand to do tasks more accurately and efficiently. They let agents gain domain expertise, new capabilities, and repeatable workflowsà€”while making those same skills reusable across different compatible agent products and teams.
 
 ### General
 
@@ -219,13 +219,14 @@ This section highlights useful MCP servers you can add to your Copilot setup to 
 - [Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Read and write files in batch operations, search file contents, list files, and validate file paths.
 - [Fetch](https://github.com/modelcontextprotocol/servers/blob/main/src/fetch) - Automate web browsing for agents to retrieve and process content from web pages, converting HTML to markdown for easier consumption.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Break down complex problems into structured steps.
-- [GitHub](https://github.com/github/github-mcp-server) - Allow your agent access to repository and workflow management.
+- [GitHub](https://github.com/github.github-mcp-server) - Allow your agent access to repository and workflow management.
 - [Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time) - Enables agents to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.
 
 ### Development MCPs
 
 - [Playwright](https://github.com/microsoft/playwright-mcp) - Playwright MCP to automate browser interactions, test web pages and work with Playwright tests.
 - [Context7](https://github.com/upstash/context7) - Inject version-specific code documentation in your agent session to provide the correct API docs for code generation.
+- [Agent Nexus](https://github.com/Strategiumfinancepartner/AgentNexus) - Discovery and real-time health verification layer for 825+ MCP servers, APIs, and agent tools with live availability and trust scoring.
 
 ### Cloud MCPs
 
