@@ -189,6 +189,10 @@ Agent Skills are portable, [open standard](https://agentskills.io/home), version
 - [Jira CLI](https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/jira-cli/SKILL.md) - Interact with Jira from the command line to create, list, view, edit, and transition issues, manage sprints and epics, and perform common Jira workflows.
 - [Skill Creator](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md) - Create new skills, modify and improve existing skills, and measure skill performance.
 
+### Marketing
+
+- [SeoByAgents AI Visibility](https://github.com/Code-and-Sorts/awesome-copilot-agents/blob/main/skills/marketing/seobyagents-ai-visibility/SKILL.md) - Audit brand mentions in AI answers with cost previews through an authenticated, paid MCP service.
+
 ### Documents
 
 - [docx](https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/documents/docx/README.md) - Document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction.
