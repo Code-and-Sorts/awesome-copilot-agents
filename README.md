@@ -226,6 +226,7 @@ This section highlights useful MCP servers you can add to your Copilot setup to 
 
 - [Playwright](https://github.com/microsoft/playwright-mcp) - Playwright MCP to automate browser interactions, test web pages and work with Playwright tests.
 - [Context7](https://github.com/upstash/context7) - Inject version-specific code documentation in your agent session to provide the correct API docs for code generation.
+- [Crawler](https://github.com/YaroslavKupriyanov/Crawler) - Read-only MCP server that gives agents a folder map with line numbers, one method with every call site, or an exact line range instead of whole files (9-14x less to read).
 
 ### Cloud MCPs
 
