@@ -216,6 +216,7 @@ This section highlights useful MCP servers you can add to your Copilot setup to 
 ### General MCPs
 
 - [Knowledge Graph Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Create a local knowledge graph for your agent to remember information across different chat sessions.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - The context plane for coding agents: memory, code, and docs linked on one self-hosted MCP server so lessons follow your code and get flagged when it changes.
 - [Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Read and write files in batch operations, search file contents, list files, and validate file paths.
 - [Fetch](https://github.com/modelcontextprotocol/servers/blob/main/src/fetch) - Automate web browsing for agents to retrieve and process content from web pages, converting HTML to markdown for easier consumption.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Break down complex problems into structured steps.
