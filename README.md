@@ -221,6 +221,7 @@ This section highlights useful MCP servers you can add to your Copilot setup to 
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Break down complex problems into structured steps.
 - [GitHub](https://github.com/github/github-mcp-server) - Allow your agent access to repository and workflow management.
 - [Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time) - Enables agents to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth read-only Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 tools), five clinical and nutrition `SKILL.md` skills, and WHO Asia-Pacific clinical calculators across 15 languages (CC BY 4.0, educational only, zero-PHI).
 
 ### Development MCPs
 
