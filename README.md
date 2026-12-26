@@ -185,6 +185,7 @@ Agent Skills are portable, [open standard](https://agentskills.io/home), version
 
 ### General
 
+- [Bump Tools MCP](https://github.com/BumpIntoPresent/bump-tools-mcp/blob/main/skills/bump-tools-mcp/SKILL.md) - Run 36 deterministic audio mastering, EBU R128 LUFS metering, BPM/key detection, stem prep, split sheets, royalty CSV auditing, DJ library conversion, and guitar rig physics tools via Remote Streamable HTTP MCP.
 - [Calculator](https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/calculator/SKILL.md) - Performs arbitrary-precision arithmetic calculations including addition, subtraction, multiplication, division, and exponents.
 - [Jira CLI](https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/jira-cli/SKILL.md) - Interact with Jira from the command line to create, list, view, edit, and transition issues, manage sprints and epics, and perform common Jira workflows.
 - [Skill Creator](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md) - Create new skills, modify and improve existing skills, and measure skill performance.
