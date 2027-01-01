@@ -171,6 +171,7 @@ The built-in available custom agents are:
 - Plan
 - AIAgentExpert
 - Configure Custom Agents (create your own)
+- [GitHub Copilot to PDF](https://neocortexai.in/github-copilot-to-pdf) - Privacy-first Chrome extension to export GitHub Copilot chat threads to clean PDF, Markdown, and JSON locally.
 
 ### AI Development Mode
 
